@@ -2,3 +2,4 @@ streamlit
 plotly
 scikit-learn
 xgboost
+numpy
